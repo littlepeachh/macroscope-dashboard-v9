@@ -55,11 +55,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24305,
-      "started_at": "2026-12-08T15:43:39+08:00",
-      "finished_at": "2026-12-08T15:44:01+08:00",
+      "rows": 24314,
+      "started_at": "2026-12-09T04:48:03+08:00",
+      "finished_at": "2026-12-09T04:48:26+08:00",
       "latest_date": "20261208",
-      "total_cached_rows": 34253,
+      "total_cached_rows": 34264,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -87,17 +87,17 @@
         },
         "^IXIC": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "^GSPC": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "^DJI": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "DX-Y.NYB": {
@@ -107,56 +107,56 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1742,
+          "rows": 1743,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1699,
+          "rows": 1698,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1699,
+          "rows": 1698,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34253
+      "cached_rows": 34264
     },
     "global_macro": {
       "status": "success",
@@ -203,10 +203,10 @@
     "valuation": {
       "status": "success",
       "rows": 765,
-      "started_at": "2026-12-08T06:05:44+08:00",
-      "finished_at": "2026-12-08T06:06:20+08:00",
-      "latest_date": "20261207",
-      "total_cached_rows": 23609,
+      "started_at": "2026-12-09T04:48:26+08:00",
+      "finished_at": "2026-12-09T04:48:49+08:00",
+      "latest_date": "20261208",
+      "total_cached_rows": 23612,
       "indices": {
         "000001.SH": {
           "status": "failed",
@@ -240,7 +240,7 @@
           "source": "乐咕乐股 / AKShare"
         }
       },
-      "cached_rows": 23609
+      "cached_rows": 23612
     },
     "crowding": {
       "status": "success",
@@ -302,8 +302,8 @@
     "deviation": {
       "status": "success",
       "rows": 2170,
-      "started_at": "2026-12-08T15:55:34+08:00",
-      "finished_at": "2026-12-08T15:55:34+08:00",
+      "started_at": "2026-12-09T04:48:49+08:00",
+      "finished_at": "2026-12-09T04:48:50+08:00",
       "latest_date": "20261104",
       "total_cached_rows": 2170,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -354,8 +354,8 @@
     "sentiment": {
       "status": "partial",
       "rows": 0,
-      "started_at": "2026-12-08T06:06:20+08:00",
-      "finished_at": "2026-12-08T06:06:20+08:00",
+      "started_at": "2026-12-09T04:48:49+08:00",
+      "finished_at": "2026-12-09T04:48:49+08:00",
       "latest_date": "20261030",
       "total_cached_rows": 73,
       "skipped": true,
@@ -369,7 +369,7 @@
       "source": "东方财富行情中心代码列表"
     }
   },
-  "updated_at": "2026-12-08T21:09:38+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "macro"
+  "updated_at": "2026-12-09T04:48:03+08:00",
+  "overall_status": "success",
+  "last_update_mode": "close"
 }
