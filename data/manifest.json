@@ -42,7 +42,7 @@
       "status": "ok"
     },
     "market.csv": {
-      "rows": 34281,
+      "rows": 34286,
       "columns": [
         "trade_date",
         "symbol",
@@ -71,7 +71,7 @@
       "status": "ok"
     },
     "valuation.csv": {
-      "rows": 23615,
+      "rows": 23618,
       "columns": [
         "trade_date",
         "index_code",
@@ -177,7 +177,7 @@
       "status": "ok"
     },
     "a_share_universe.csv": {
-      "rows": 5562,
+      "rows": 4740,
       "columns": [
         "code",
         "exchange",
