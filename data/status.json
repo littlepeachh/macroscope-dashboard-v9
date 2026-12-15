@@ -55,11 +55,11 @@
     },
     "market": {
       "status": "success",
-      "rows": 24375,
-      "started_at": "2026-12-15T13:34:54+08:00",
-      "finished_at": "2026-12-15T13:35:15+08:00",
+      "rows": 24384,
+      "started_at": "2026-12-16T00:01:48+08:00",
+      "finished_at": "2026-12-16T00:02:09+08:00",
       "latest_date": "20261215",
-      "total_cached_rows": 34323,
+      "total_cached_rows": 34334,
       "symbols": {
         "000001.SH": {
           "status": "failed",
@@ -87,17 +87,17 @@
         },
         "^IXIC": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "^GSPC": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "^DJI": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "DX-Y.NYB": {
@@ -107,69 +107,69 @@
         },
         "AAPL": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "MSFT": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "NVDA": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "AMZN": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "GOOGL": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "META": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "TSLA": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "MU": {
           "status": "success",
-          "rows": 1747,
+          "rows": 1748,
           "source": "Yahoo Finance / yfinance"
         },
         "005930.KS": {
           "status": "success",
-          "rows": 1704,
+          "rows": 1703,
           "source": "Yahoo Finance / yfinance"
         },
         "000660.KS": {
           "status": "success",
-          "rows": 1704,
+          "rows": 1703,
           "source": "Yahoo Finance / yfinance"
         }
       },
-      "cached_rows": 34323
+      "cached_rows": 34334
     },
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2026-12-14T18:00:09+08:00",
-      "finished_at": "2026-12-14T18:11:41+08:00",
-      "latest_date": "20261210",
-      "total_cached_rows": 30082,
+      "started_at": "2026-12-16T00:02:09+08:00",
+      "finished_at": "2026-12-16T00:13:42+08:00",
+      "latest_date": "20261211",
+      "total_cached_rows": 30084,
       "source_details": {
         "DGS2": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261210",
+          "latest_date": "20261211",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)\"))",
@@ -179,7 +179,7 @@
         "DGS10": {
           "status": "success",
           "rows": 1,
-          "latest_date": "20261210",
+          "latest_date": "20261211",
           "source": "美联储H.15当前发布页",
           "fallback_errors": [
             "FRED CSV: ReadTimeout(ReadTimeoutError(\"HTTPSConnectionPool(host='fred.stlouisfed.org', port=443): Read timed out. (read timeout=45)\"))",
@@ -192,13 +192,13 @@
         }
       },
       "latest_by_series": {
-        "DGS2": "20261210",
-        "DGS10": "20261210",
+        "DGS2": "20261211",
+        "DGS10": "20261211",
         "NET_USD_LIQUIDITY_SOMA": "20260722",
         "NET_USD_LIQUIDITY_TOTAL_ASSETS": "20260722"
       },
       "note": "DGS10独立抓取；美元净流动性使用FRED的SOMA/总资产、TGA、RRP公开序列计算。",
-      "cached_rows": 30082
+      "cached_rows": 30084
     },
     "valuation": {
       "status": "success",
@@ -302,8 +302,8 @@
     "deviation": {
       "status": "success",
       "rows": 2170,
-      "started_at": "2026-12-15T13:36:34+08:00",
-      "finished_at": "2026-12-15T13:36:34+08:00",
+      "started_at": "2026-12-16T00:13:42+08:00",
+      "finished_at": "2026-12-16T00:13:42+08:00",
       "latest_date": "20261104",
       "total_cached_rows": 2170,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -366,7 +366,7 @@
       "source": "东方财富行情中心代码列表"
     }
   },
-  "updated_at": "2026-12-15T15:55:51+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "evening"
+  "updated_at": "2026-12-16T00:01:48+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }
