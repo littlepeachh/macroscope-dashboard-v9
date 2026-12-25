@@ -71,7 +71,7 @@
       "status": "ok"
     },
     "valuation.csv": {
-      "rows": 23648,
+      "rows": 23651,
       "columns": [
         "trade_date",
         "index_code",
