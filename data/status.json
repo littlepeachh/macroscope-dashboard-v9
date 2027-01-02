@@ -56,8 +56,8 @@
     "market": {
       "status": "success",
       "rows": 24538,
-      "started_at": "2027-01-02T00:53:53+08:00",
-      "finished_at": "2027-01-02T00:54:14+08:00",
+      "started_at": "2027-01-02T10:42:19+08:00",
+      "finished_at": "2027-01-02T10:42:40+08:00",
       "latest_date": "20261231",
       "total_cached_rows": 34488,
       "symbols": {
@@ -161,8 +161,8 @@
     "global_macro": {
       "status": "success",
       "rows": 2,
-      "started_at": "2027-01-01T10:45:06+08:00",
-      "finished_at": "2027-01-01T10:56:39+08:00",
+      "started_at": "2027-01-02T10:42:40+08:00",
+      "finished_at": "2027-01-02T10:54:11+08:00",
       "latest_date": "20261230",
       "total_cached_rows": 30106,
       "source_details": {
@@ -302,8 +302,8 @@
     "deviation": {
       "status": "success",
       "rows": 2170,
-      "started_at": "2027-01-02T00:54:41+08:00",
-      "finished_at": "2027-01-02T00:54:41+08:00",
+      "started_at": "2027-01-02T10:54:11+08:00",
+      "finished_at": "2027-01-02T10:54:12+08:00",
       "latest_date": "20261104",
       "total_cached_rows": 2170,
       "method": "(指数收盘/20或30周期均线-1)×100%；周期包括周K和月K",
@@ -369,7 +369,7 @@
       "source": "东方财富行情中心代码列表"
     }
   },
-  "updated_at": "2027-01-02T02:29:29+08:00",
-  "overall_status": "partial",
-  "last_update_mode": "evening"
+  "updated_at": "2027-01-02T10:42:19+08:00",
+  "overall_status": "success",
+  "last_update_mode": "global"
 }
